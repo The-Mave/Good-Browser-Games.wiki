@@ -1,6 +1,3 @@
-Welcome to the Good-Browser-Games wiki!
-# PRÁTICA PROFISSIONAL EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS 05J
-## Documentação do projeto Good-Browser-Games
 ---
 
 **Índice**
