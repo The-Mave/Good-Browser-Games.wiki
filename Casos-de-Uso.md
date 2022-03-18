@@ -2,7 +2,7 @@
 
 A figura a seguir apresenta o diagrama de casos de uso:
 
-![Diagrama de casos de uso](diagramas/casos-de-uso.png)
+![](https://cdn.discordapp.com/attachments/943302835418824736/954205328927490058/Diagrama_Casos_de_Uso.jpg)
 
 
 ## 8.1. Acessar funções restritas
