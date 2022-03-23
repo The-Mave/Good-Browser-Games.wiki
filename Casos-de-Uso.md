@@ -22,7 +22,7 @@ A figura a seguir apresenta o diagrama de casos de uso:
 
 1.	Usuário acessa o sistema;
 2.	Sistema mostra as opções da tela inicial;
-3.	Usuário seleciona a opção de cadastro de usuário;
+3.	Usuário seleciona a opção de cadastro;
 4.	Sistema mostra formulário a ser preenchido;
 5.	Usuário preenche formulário com os dados requeridos e envia;
 6.	Sistema faz verificação dos campos, notifica confirmação;
@@ -56,7 +56,7 @@ b)	Volta ao passo 4.
 
 **Fluxo principal:** 
 
-1.	Usuário acessa um jogo;
+1.	Usuário busca/acessa um jogo;
 2.	Sistema exibe informações do jogo e algumas opções;
 3.	Usuário seleciona opção de fazer avaliação do jogo;
 4.	Sistema exibe uma tela onde o usuário pode fazer um comentário e avaliar com estrelas;
@@ -86,8 +86,46 @@ b)	Volta ao passo 4.
 
 **Fluxo principal:** 
 
-1.	Usuário acessa um jogo;
+1.	Usuário busca/acessa um jogo;
 2.	Sistema exibe informações do jogo e algumas opções;
 3.	Usuário seleciona como útil ou não um comentário na página;
 4.	Sistema manda mensagem de confirmação;
 
+
+-----------------------------------------------------------------------
+
+ Descrição do Administrador
+
+## 8.1. Afiliação do administrador
+
+**Nome do caso de uso:** Afiliar-se
+
+**Resumo:** Administrador faz cadastro na página.
+
+**Pré-condições:**
+* Dados do administrador
+
+**Pós-condições:**
+* O administrador pode obter informações e realizar funções disponíveis para o seu nível de acesso.
+
+**Fluxo principal:** 
+
+1.	Administrador acessa o sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona a opção de cadastro;
+4.	Sistema mostra formulário a ser preenchido;
+5.	Administrador preenche formulário com os dados requeridos e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema redireciona para a tela da plataforma;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe os dados que faltam preencher no formulário;
+b)	Volta ao passo 4.
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
