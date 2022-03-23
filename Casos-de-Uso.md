@@ -129,3 +129,104 @@ b)	Volta ao passo 4.
 #### (Preenchimento de dado(s) inválidos(s))
 a)	Sistema exibe os dados inválidos no formulário;
 b)	Volta ao passo 4.
+
+## 8.2. Administrador gera relatórios
+
+**Nome do caso de uso:** Gerar relatórios
+
+**Resumo:** Administrador gera relatórios com os dados dos jogos.
+
+**Pré-condições:**
+* Administrador deve estar cadastrado.
+
+**Pós-condições:**
+* O administrador terá um relatório com as informações solicitadas.
+
+**Fluxo principal:** 
+
+1.	Administrador realiza login no sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona opções de Gerar Relatório;
+4.	Sistema solicita categorias e datas para filtrar no relatório;
+5.	Administrador preenche as informações e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema gera relatório e exibe na tela;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe que é necessário selecionar categoria e data para o relatório;
+b)	Volta ao passo 4.
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos;
+b)	Volta ao passo 4.
+
+
+
+## 8.3. Administrador cadastra jogos
+
+**Nome do caso de uso:** Cadastrar jogos
+
+**Resumo:** Administrador cadastra novos jogos.
+
+**Pré-condições:**
+* Administrador deve estar cadastrado e deve existir pelo menos uma categoria.
+
+**Pós-condições:**
+* O administrador terá cadastrado um jogo.
+
+**Fluxo principal:** 
+
+1.	Administrador realiza login no sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona opções de Cadastrar Jogo;
+4.	Sistema solicita preenchimento das informações do jogo e sua categoria em um formulário;
+5.	Administrador preenche as informações do formulário e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema cadastra o jogo;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe os dados que faltam preencher no formulário;
+b)	Volta ao passo 4.
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
+
+
+## 8.4. Administrador cadastra categoria
+
+**Nome do caso de uso:** Cadastrar categoria
+
+**Resumo:** Administrador cadastra nova categoria.
+
+**Pré-condições:**
+* Administrador deve estar cadastrado.
+
+**Pós-condições:**
+* O administrador terá cadastrado uma categoria.
+
+**Fluxo principal:** 
+
+1.	Administrador realiza login no sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona opções de Cadastrar Categoria;
+4.	Sistema solicita nome da categoria;
+5.	Administrador preenche o nome e envia;
+6.	Sistema faz verificação do campo, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema cadastra a categoria;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
