@@ -130,53 +130,233 @@ Os softwares que serão adquiridos para compor o sistema são:
 
 # 8. Casos de uso
 
-A figura a seguir apresenta o diagrama de casos de uso:
 
-![Diagrama de casos de uso](diagramas/casos-de-uso.png)
+# Descrição do Cliente
 
+## 8.1. Afiliação do cliente
 
-## 8.1. Acessar funções restritas
+**Nome do caso de uso:** Afiliar-se
 
-**Nome do caso de uso:** Acessar funções restritas
-
-**Resumo:** Para ganhar acesso a informações restritas ou personalizadas, fazer pedidos ou outras transações especializadas, um usuário precisa se autenticar e o sistema determinará seu nível de acesso.
+**Resumo:** Usuário faz cadastro na página.
 
 **Pré-condições:**
-* O usuário já se registrou.
+* Dados do usuário
 
 **Pós-condições:**
 * O usuário pode obter informações e realizar funções disponíveis para o seu nível de acesso.
 
 **Fluxo principal:** 
 
-1. O usuário seleciona a operação para efetuar o login.
-2. O sistema solicita o seu *username* e a sua senha.
-3. O usuário entra seu *username*  e sua senha.
-4. O sistema verifica que o *username* e a senha correspondem às informações de um de seus usuários registrados.
-5. O sistema inicia uma sessão e apresenta uma mensagem de boas-vindas baseada nas preferências do usuário.
+1.	Usuário acessa o sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Usuário seleciona a opção de cadastro;
+4.	Sistema mostra formulário a ser preenchido;
+5.	Usuário preenche formulário com os dados requeridos e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Usuário clica para continuar;
+8.	Sistema redireciona para a tela da plataforma;
 
 
 **Fluxos alternativos:**
 
-Passo 4:
-* Se o *username* é invalido, o caso de uso retorna para o passo 2.
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe os dados que faltam preencher no formulário;
+b)	Volta ao passo 4.
 
-Passo 4:
-* Se o *username* é válido e a senha é inválida, o sistema dá uma nova oportunidade para o usuário entrar a senha. Quando o usuário entra outra senha, o caso de uso continua com o passo 4, utilizando o *username* já informado e a nova senha.
-
-
-## 8.2. Efetuar registro
-
-> (em elaboração)
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
 
 
-## 8.3. Efetuar seu próprio pedido
 
-> (em elaboração)
+## 8.2. Usuário avalia jogos
 
-## 8.4. Efetuar pedido para o cliente
+**Nome do caso de uso:** Avaliar jogos
 
-> (em elaboração)
+**Resumo:** Usuário faz avaliação de um jogo com um estrelas e/ou comentário.
+
+**Pré-condições:**
+* Usuário deve já deve ser cadastrado no sistema.
+
+**Pós-condições:**
+* A avaliação do usuário poderá ser visualizada por outros usuários.
+
+**Fluxo principal:** 
+
+1.	Usuário busca/acessa um jogo;
+2.	Sistema exibe informações do jogo e algumas opções;
+3.	Usuário seleciona opção de fazer avaliação do jogo;
+4.	Sistema exibe uma tela onde o usuário pode fazer um comentário e avaliar com estrelas;
+5.	Usuário faz preenchimento da avaliação com comentário e estrelas e seleciona para confirmar;
+6.	Sistema verifica se as estrelas foram preenchidas e manda mensagem de confirmação;
+7.	Sistema exibe a tela do jogo novamente;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe que as estrelas devem ser preenchidas;
+b)	Volta ao passo 4.
+
+
+## 8.3. Usuário classifica avaliações
+
+**Nome do caso de uso:** Classificar avaliações 
+
+**Resumo:** Usuário classifica avaliações de outros usuários como úteis ou não.
+
+**Pré-condições:**
+* Usuário deve já deve ser cadastrado no sistema.
+
+**Pós-condições:**
+* A classificação do usuário poderá ser visualizada por outros usuários.
+
+**Fluxo principal:** 
+
+1.	Usuário busca/acessa um jogo;
+2.	Sistema exibe informações do jogo e algumas opções;
+3.	Usuário seleciona como útil ou não um comentário na página;
+4.	Sistema manda mensagem de confirmação;
+
+
+-----------------------------------------------------------------------
+
+# Descrição do Administrador
+
+## 8.1. Afiliação do administrador
+
+**Nome do caso de uso:** Afiliar-se
+
+**Resumo:** Administrador faz cadastro na página.
+
+**Pré-condições:**
+* Dados do administrador
+
+**Pós-condições:**
+* O administrador pode obter informações e realizar funções disponíveis para o seu nível de acesso.
+
+**Fluxo principal:** 
+
+1.	Administrador acessa o sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona a opção de cadastro;
+4.	Sistema mostra formulário a ser preenchido;
+5.	Administrador preenche formulário com os dados requeridos e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema redireciona para a tela da plataforma;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe os dados que faltam preencher no formulário;
+b)	Volta ao passo 4.
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
+
+## 8.2. Administrador gera relatórios
+
+**Nome do caso de uso:** Gerar relatórios
+
+**Resumo:** Administrador gera relatórios com os dados dos jogos.
+
+**Pré-condições:**
+* Administrador deve estar cadastrado.
+
+**Pós-condições:**
+* O administrador terá um relatório com as informações solicitadas.
+
+**Fluxo principal:** 
+
+1.	Administrador realiza login no sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona opções de Gerar Relatório;
+4.	Sistema solicita categorias e datas para filtrar no relatório;
+5.	Administrador preenche as informações e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema gera relatório e exibe na tela;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe que é necessário selecionar categoria e data para o relatório;
+b)	Volta ao passo 4.
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos;
+b)	Volta ao passo 4.
+
+
+
+## 8.3. Administrador cadastra jogos
+
+**Nome do caso de uso:** Cadastrar jogos
+
+**Resumo:** Administrador cadastra novos jogos.
+
+**Pré-condições:**
+* Administrador deve estar cadastrado e deve existir pelo menos uma categoria.
+
+**Pós-condições:**
+* O administrador terá cadastrado um jogo.
+
+**Fluxo principal:** 
+
+1.	Administrador realiza login no sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona opções de Cadastrar Jogo;
+4.	Sistema solicita preenchimento das informações do jogo e sua categoria em um formulário;
+5.	Administrador preenche as informações do formulário e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema cadastra o jogo;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe os dados que faltam preencher no formulário;
+b)	Volta ao passo 4.
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
+
+
+## 8.4. Administrador cadastra categoria
+
+**Nome do caso de uso:** Cadastrar categoria
+
+**Resumo:** Administrador cadastra nova categoria.
+
+**Pré-condições:**
+* Administrador deve estar cadastrado.
+
+**Pós-condições:**
+* O administrador terá cadastrado uma categoria.
+
+**Fluxo principal:** 
+
+1.	Administrador realiza login no sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Administrador seleciona opções de Cadastrar Categoria;
+4.	Sistema solicita nome da categoria;
+5.	Administrador preenche o nome e envia;
+6.	Sistema faz verificação do campo, notifica confirmação;
+7.	Administrador clica para continuar;
+8.	Sistema cadastra a categoria;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
 
 
 # 9. Wireframes
