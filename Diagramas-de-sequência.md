@@ -4,7 +4,7 @@ A seguir, os diagramas de sequência de acordo com os Casos de Uso:
 
 ![](https://cdn.discordapp.com/attachments/943302835418824736/955975990838972468/Casos_de_Uso.jpg)
 
-# Diagramas Cliente 
+# Diagramas Usuário
 
 ## Afiliar-se
 ![](https://media.discordapp.net/attachments/943302835418824736/954205327702782003/Afiliar-se_Usuario.jpg?width=1440&height=588)
@@ -17,7 +17,7 @@ A seguir, os diagramas de sequência de acordo com os Casos de Uso:
 
 
 
-# Diagrama Profissional 
+# Diagramas Administrador
 
 ## Afiliar-se
 ![](https://media.discordapp.net/attachments/943302835418824736/954205327354650655/Afiliar-se_Adm.jpg?width=1440&height=581)
