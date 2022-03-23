@@ -1,6 +1,6 @@
 # 9. Wireframes
 
-<img src"https://user-images.githubusercontent.com/78883240/159799911-63188e86-1b2f-4524-afff-671ee9d9cac9.png"  width="520" height="461" />
+<img src"https://user-images.githubusercontent.com/78883240/159799911-63188e86-1b2f-4524-afff-671ee9d9cac9.png"  width="520px" height="461px" />
 ![teste](https://user-images.githubusercontent.com/78883240/159806155-04b22f3d-e438-4310-a991-8b89a3e47357.png)
 
 * Dois menus de rolagem horizontais, um com os jogos mais bem avaliados pelos jogadores e outro com os jogos recomendados para o usuário.
