@@ -94,7 +94,7 @@ b)	Volta ao passo 4.
 
 -----------------------------------------------------------------------
 
- Descrição do Administrador
+# Descrição do Administrador
 
 ## 8.1. Afiliação do administrador
 
