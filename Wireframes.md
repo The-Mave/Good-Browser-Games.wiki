@@ -1,6 +1,5 @@
 # 9. Wireframes
 
-<img src"https://user-images.githubusercontent.com/78883240/159799911-63188e86-1b2f-4524-afff-671ee9d9cac9.png"  width="520px" height="461px" />
 ![teste](https://user-images.githubusercontent.com/78883240/159806155-04b22f3d-e438-4310-a991-8b89a3e47357.png)
 
 * Dois menus de rolagem horizontais, um com os jogos mais bem avaliados pelos jogadores e outro com os jogos recomendados para o usuário.
@@ -10,7 +9,7 @@
 * Uma lupa (barra de pesquisa) para o jogador poder procurar especificamente por um jogo
 
 
-![CATEGORIAS](https://user-images.githubusercontent.com/78883240/159800040-3f883c58-651e-48b8-85c4-5882c704c9b3.png)
+![CATEGORIAS](https://user-images.githubusercontent.com/78883240/159800040-3f883c58-651e-48b8-85c4-5882c704c9b3.png | width=520px)
 * Todas as categorias estarão no menu hamburguer
 ![menu_hamb](https://user-images.githubusercontent.com/78883240/159805391-8e4579f2-797c-4ef4-ab2e-cf905b02a563.gif)
 * Lembrando que um jogo pode aparecer em mais de uma categoria.
