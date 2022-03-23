@@ -2,48 +2,92 @@
 
 A figura a seguir apresenta o diagrama de casos de uso:
 
-![](https://cdn.discordapp.com/attachments/943302835418824736/954205328927490058/Diagrama_Casos_de_Uso.jpg)
+![](https://cdn.discordapp.com/attachments/943302835418824736/955975990838972468/Casos_de_Uso.jpg)
 
+# Descrição do Cliente
 
-## 8.1. Acessar funções restritas
+## 8.1. Afiliação do cliente
 
-**Nome do caso de uso:** Acessar funções restritas
+**Nome do caso de uso:** Afiliar-se
 
-**Resumo:** Para ganhar acesso a informações restritas ou personalizadas, fazer pedidos ou outras transações especializadas, um usuário precisa se autenticar e o sistema determinará seu nível de acesso.
+**Resumo:** Usuário faz cadastro na página.
 
 **Pré-condições:**
-* O usuário já se registrou.
+* Dados do usuário
 
 **Pós-condições:**
 * O usuário pode obter informações e realizar funções disponíveis para o seu nível de acesso.
 
 **Fluxo principal:** 
 
-1. O usuário seleciona a operação para efetuar o login.
-2. O sistema solicita o seu *username* e a sua senha.
-3. O usuário entra seu *username*  e sua senha.
-4. O sistema verifica que o *username* e a senha correspondem às informações de um de seus usuários registrados.
-5. O sistema inicia uma sessão e apresenta uma mensagem de boas-vindas baseada nas preferências do usuário.
+1.	Usuário acessa o sistema;
+2.	Sistema mostra as opções da tela inicial;
+3.	Usuário seleciona a opção de cadastro de usuário;
+4.	Sistema mostra formulário a ser preenchido;
+5.	Usuário preenche formulário com os dados requeridos e envia;
+6.	Sistema faz verificação dos campos, notifica confirmação;
+7.	Usuário clica para continuar;
+8.	Sistema redireciona para a tela da plataforma;
 
 
 **Fluxos alternativos:**
 
-Passo 4:
-* Se o *username* é invalido, o caso de uso retorna para o passo 2.
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe os dados que faltam preencher no formulário;
+b)	Volta ao passo 4.
 
-Passo 4:
-* Se o *username* é válido e a senha é inválida, o sistema dá uma nova oportunidade para o usuário entrar a senha. Quando o usuário entra outra senha, o caso de uso continua com o passo 4, utilizando o *username* já informado e a nova senha.
-
-
-## 8.2. Efetuar registro
-
-> (em elaboração)
+#### (Preenchimento de dado(s) inválidos(s))
+a)	Sistema exibe os dados inválidos no formulário;
+b)	Volta ao passo 4.
 
 
-## 8.3. Efetuar seu próprio pedido
 
-> (em elaboração)
+## 8.2. Usuário avalia jogos
 
-## 8.4. Efetuar pedido para o cliente
+**Nome do caso de uso:** Avaliar jogos
 
-> (em elaboração)
+**Resumo:** Usuário faz avaliação de um jogo com um estrelas e/ou comentário.
+
+**Pré-condições:**
+* Usuário deve já deve ser cadastrado no sistema.
+
+**Pós-condições:**
+* A avaliação do usuário poderá ser visualizada por outros usuários.
+
+**Fluxo principal:** 
+
+1.	Usuário acessa um jogo;
+2.	Sistema exibe informações do jogo e algumas opções;
+3.	Usuário seleciona opção de fazer avaliação do jogo;
+4.	Sistema exibe uma tela onde o usuário pode fazer um comentário e avaliar com estrelas;
+5.	Usuário faz preenchimento da avaliação com comentário e estrelas e seleciona para confirmar;
+6.	Sistema verifica se as estrelas foram preenchidas e manda mensagem de confirmação;
+7.	Sistema exibe a tela do jogo novamente;
+
+
+**Fluxos alternativos:**
+
+#### (Preenchimento de dado(s) incompleto(s))
+a)	Sistema exibe que as estrelas devem ser preenchidas;
+b)	Volta ao passo 4.
+
+
+## 8.3. Usuário classifica avaliações
+
+**Nome do caso de uso:** Classificar avaliações 
+
+**Resumo:** Usuário classifica avaliações de outros usuários como úteis ou não.
+
+**Pré-condições:**
+* Usuário deve já deve ser cadastrado no sistema.
+
+**Pós-condições:**
+* A classificação do usuário poderá ser visualizada por outros usuários.
+
+**Fluxo principal:** 
+
+1.	Usuário acessa um jogo;
+2.	Sistema exibe informações do jogo e algumas opções;
+3.	Usuário seleciona como útil ou não um comentário na página;
+4.	Sistema manda mensagem de confirmação;
+
