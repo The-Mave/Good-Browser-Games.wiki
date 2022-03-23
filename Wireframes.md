@@ -3,6 +3,7 @@
 ![HOME](https://user-images.githubusercontent.com/78883240/159799911-63188e86-1b2f-4524-afff-671ee9d9cac9.png)
 * Dois menus de rolagem horizontais, um com os jogos mais bem avaliados pelos jogadores e outro com os jogos recomendados para o usuário.
 * Uma lupa (barra de pesquisa) para o jogador poder procurar especificamente por um jogo
+![horizontal_scrool](https://user-images.githubusercontent.com/78883240/159804115-165792d4-04b4-4bfc-9222-cf9fea61cbda.gif)
 
 ![CATEGORIAS](https://user-images.githubusercontent.com/78883240/159800040-3f883c58-651e-48b8-85c4-5882c704c9b3.png)
 * Um menu hamburguer que armazenara um filtro dos jogos por categoria. Lembrando que um jogo pode aparecer em mais de uma categoria.
