@@ -3,6 +3,8 @@
 ![HOME](https://user-images.githubusercontent.com/78883240/159799911-63188e86-1b2f-4524-afff-671ee9d9cac9.png)
 
 * Dois menus de rolagem horizontais, um com os jogos mais bem avaliados pelos jogadores e outro com os jogos recomendados para o usuário.
+
+
 ![horizontal_scrool](https://user-images.githubusercontent.com/78883240/159804115-165792d4-04b4-4bfc-9222-cf9fea61cbda.gif)
 * Uma lupa (barra de pesquisa) para o jogador poder procurar especificamente por um jogo
 
