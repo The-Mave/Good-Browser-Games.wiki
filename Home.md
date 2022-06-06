@@ -1,3 +1,5 @@
+http://goodbrowsergamess.herokuapp.com/
+
 # 1. Introdução
 
 Este é um documento de especificação de requisitos para um novo aplicativo web de avaliação de jogos. 
